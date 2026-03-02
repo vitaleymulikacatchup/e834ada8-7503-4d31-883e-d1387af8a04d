@@ -91,13 +91,13 @@ export default function LandingPage() {
           gridVariant="three-columns-all-equal-width"
           products={[
             {
-              id: "romantic-rose",              name: "Romantic Rose Ensemble",              price: "$89.00",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-pink-roses-single-branch-rose-with-green-leaves-inside-vase_114579-1440.jpg",              imageAlt: "rose arrangement floral bouquet wedding flowers luxury flowers premium arrangement",              initialQuantity: 1
+              id: "romantic-rose",              name: "Romantic Rose Ensemble",              price: "$89.00",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-pink-roses-single-branch-rose-with-green-leaves-inside-vase_114579-1440.jpg?_wi=1",              imageAlt: "rose arrangement floral bouquet wedding flowers luxury flowers premium arrangement",              initialQuantity: 1
             },
             {
-              id: "spring-garden",              name: "Spring Garden Collection",              price: "$75.00",              imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-colorful-tulips-baby-s-breath-flower-wooden-desk_23-2148048500.jpg",              imageAlt: "tulip arrangement spring flowers colorful bouquet fresh flowers garden arrangement",              initialQuantity: 1
+              id: "spring-garden",              name: "Spring Garden Collection",              price: "$75.00",              imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-colorful-tulips-baby-s-breath-flower-wooden-desk_23-2148048500.jpg?_wi=1",              imageAlt: "tulip arrangement spring flowers colorful bouquet fresh flowers garden arrangement",              initialQuantity: 1
             },
             {
-              id: "modern-minimalist",              name: "Modern Minimalist Bouquet",              price: "$65.00",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-dried-flowers-glass-vase-light-background-with-sunlight_169016-12896.jpg",              imageAlt: "dried flowers modern arrangement minimalist flowers contemporary floral artistic bouquet",              initialQuantity: 1
+              id: "modern-minimalist",              name: "Modern Minimalist Bouquet",              price: "$65.00",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-dried-flowers-glass-vase-light-background-with-sunlight_169016-12896.jpg?_wi=1",              imageAlt: "dried flowers modern arrangement minimalist flowers contemporary floral artistic bouquet",              initialQuantity: 1
             }
           ]}
         />
@@ -113,19 +113,19 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              title: "Custom Arrangements",              description: "Personalized designs created specifically for your event, color palette, and preferences. Our florists work with you to bring your vision to life.",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-pink-roses-single-branch-rose-with-green-leaves-inside-vase_114579-1440.jpg",              imageAlt: "rose arrangement floral bouquet wedding flowers luxury flowers premium arrangement"
+              title: "Custom Arrangements",              description: "Personalized designs created specifically for your event, color palette, and preferences. Our florists work with you to bring your vision to life.",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-pink-roses-single-branch-rose-with-green-leaves-inside-vase_114579-1440.jpg?_wi=2",              imageAlt: "rose arrangement floral bouquet wedding flowers luxury flowers premium arrangement"
             },
             {
               id: 2,
-              title: "Wedding Florals",              description: "Complete floral packages for your wedding day, including bridal bouquets, centerpieces, ceremony arrangements, and venue styling.",              imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-colorful-tulips-baby-s-breath-flower-wooden-desk_23-2148048500.jpg",              imageAlt: "tulip arrangement spring flowers colorful bouquet fresh flowers garden arrangement"
+              title: "Wedding Florals",              description: "Complete floral packages for your wedding day, including bridal bouquets, centerpieces, ceremony arrangements, and venue styling.",              imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-colorful-tulips-baby-s-breath-flower-wooden-desk_23-2148048500.jpg?_wi=2",              imageAlt: "tulip arrangement spring flowers colorful bouquet fresh flowers garden arrangement"
             },
             {
               id: 3,
-              title: "Event Decoration",              description: "Transform any venue with stunning floral installations, from intimate gatherings to grand corporate events. We handle setup and styling.",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-dried-flowers-glass-vase-light-background-with-sunlight_169016-12896.jpg",              imageAlt: "dried flowers modern arrangement minimalist flowers contemporary floral artistic bouquet"
+              title: "Event Decoration",              description: "Transform any venue with stunning floral installations, from intimate gatherings to grand corporate events. We handle setup and styling.",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-dried-flowers-glass-vase-light-background-with-sunlight_169016-12896.jpg?_wi=2",              imageAlt: "dried flowers modern arrangement minimalist flowers contemporary floral artistic bouquet"
             },
             {
               id: 4,
-              title: "Subscription Service",              description: "Receive fresh seasonal arrangements delivered to your home or office weekly, bi-weekly, or monthly. Sustainability and beauty combined.",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-pink-roses-single-branch-rose-with-green-leaves-inside-vase_114579-1440.jpg",              imageAlt: "rose arrangement floral bouquet wedding flowers luxury flowers premium arrangement"
+              title: "Subscription Service",              description: "Receive fresh seasonal arrangements delivered to your home or office weekly, bi-weekly, or monthly. Sustainability and beauty combined.",              imageSrc: "http://img.b2bpic.net/free-photo/bouquet-pink-roses-single-branch-rose-with-green-leaves-inside-vase_114579-1440.jpg?_wi=3",              imageAlt: "rose arrangement floral bouquet wedding flowers luxury flowers premium arrangement"
             }
           ]}
         />
@@ -139,16 +139,16 @@ export default function LandingPage() {
           useInvertedBackground={true}
           testimonials={[
             {
-              id: "1",              title: "Made Our Wedding Day Perfect",              quote: "Nano's team transformed our vision into the most beautiful floral arrangements. Every detail was perfect, and the flowers lasted beautifully throughout the entire event.",              name: "Sarah Johnson",              role: "Bride",              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg",              imageAlt: "woman portrait happy customer smiling face professional headshot female avatar"
+              id: "1",              title: "Made Our Wedding Day Perfect",              quote: "Nano's team transformed our vision into the most beautiful floral arrangements. Every detail was perfect, and the flowers lasted beautifully throughout the entire event.",              name: "Sarah Johnson",              role: "Bride",              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg?_wi=1",              imageAlt: "woman portrait happy customer smiling face professional headshot female avatar"
             },
             {
-              id: "2",              title: "Exceptional Service and Quality",              quote: "The quality of blooms and the artistry in each arrangement is unmatched. We order from Nano for all our corporate events and never look back.",              name: "Michael Chen",              role: "Event Coordinator",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg",              imageAlt: "man portrait happy customer smiling face professional headshot male avatar"
+              id: "2",              title: "Exceptional Service and Quality",              quote: "The quality of blooms and the artistry in each arrangement is unmatched. We order from Nano for all our corporate events and never look back.",              name: "Michael Chen",              role: "Event Coordinator",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg?_wi=1",              imageAlt: "man portrait happy customer smiling face professional headshot male avatar"
             },
             {
-              id: "3",              title: "Weekly Flowers Brighten My Home",              quote: "The subscription service is amazing. Fresh, beautiful arrangements arrive every week, and the variety keeps surprising us. It's like having a florist on speed dial.",              name: "Emily Rodriguez",              role: "Homeowner",              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg",              imageAlt: "woman portrait happy customer smiling face professional headshot female avatar"
+              id: "3",              title: "Weekly Flowers Brighten My Home",              quote: "The subscription service is amazing. Fresh, beautiful arrangements arrive every week, and the variety keeps surprising us. It's like having a florist on speed dial.",              name: "Emily Rodriguez",              role: "Homeowner",              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg?_wi=2",              imageAlt: "woman portrait happy customer smiling face professional headshot female avatar"
             },
             {
-              id: "4",              title: "Professional and Passionate",              quote: "The team at Nano truly cares about their craft. Custom work, attention to detail, and a passion for flowers. Highly recommended for any occasion.",              name: "David Kim",              role: "Business Owner",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg",              imageAlt: "man portrait happy customer smiling face professional headshot male avatar"
+              id: "4",              title: "Professional and Passionate",              quote: "The team at Nano truly cares about their craft. Custom work, attention to detail, and a passion for flowers. Highly recommended for any occasion.",              name: "David Kim",              role: "Business Owner",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport_107420-85035.jpg?_wi=2",              imageAlt: "man portrait happy customer smiling face professional headshot male avatar"
             }
           ]}
         />
